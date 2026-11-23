@@ -1,0 +1,11 @@
+{
+  "appId": "com.smartpos.billing",
+  "appName": "SmartPOS",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": true
+  },
+  "server": {
+    "androidScheme": "https"
+  }
+}

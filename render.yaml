@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: smartpos
+    runtime: node
+    region: singapore
+    branch: main
+    plan: free
+    rootDir: server
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_VERSION
+        value: 24
+      # For permanent cloud data, add DATABASE_URL in the Render dashboard.
+      # - key: DATABASE_URL
+      #   sync: false

@@ -1,0 +1,23 @@
+{
+  "name": "smartpos-mobile",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "SmartPOS web app wrapped for Android with Capacitor",
+  "scripts": {
+    "start": "cd server && npm start",
+    "dev": "cd server && npm run dev",
+    "cap:sync": "npx cap sync android",
+    "cap:open": "npx cap open android",
+    "cap:android": "npx cap add android",
+    "build:apk": "node scripts/build-apk.js"
+  },
+  "dependencies": {
+    "@capacitor-community/bluetooth-le": "^8.4.0",
+    "@capacitor/android": "^8.0.0",
+    "@capacitor/core": "^8.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^8.0.0"
+  }
+}

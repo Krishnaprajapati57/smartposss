@@ -1,0 +1,13 @@
+node_modules/
+server/node_modules/
+data/
+*.log
+.env
+server/.env
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/.idea/
+*.apk
+*.aab
